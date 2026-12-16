@@ -8,7 +8,7 @@
   "server": {
     "ip": "PlayFFM.aternos.me",
     "port": 45281,
-    "version": "",
+    "version": "1.21.4",
     "try-creative": false
   },
   "position": {
